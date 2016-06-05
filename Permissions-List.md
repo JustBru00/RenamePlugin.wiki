@@ -14,3 +14,11 @@ Permission for all materials: `epicrename.rename.*`
 
 ### Command Lore
 Basic Permission: `epicrename.lore`    
+
+
+### Character limit permissions
+Bypass permission: `epicrename.bypass.charlimit`    
+
+ 
+
+
