@@ -1,15 +1,15 @@
-## List of permissions
+# List of permissions
 
 
-# Command EpicRename
+### Command EpicRename
 No permissions. Permissions will be added in a future update. (Probably when issue #31 is completed.)
 
 
-# Command Rename
+### Command Rename
 Basic permission: epicrename.rename
 Per material permission: epicrename.rename.MATERIAL_HERE
 Permission for all materials: epicrename.rename.*
 
 
-# Command Lore
+### Command Lore
 Basic Permission: epicrename.lore
