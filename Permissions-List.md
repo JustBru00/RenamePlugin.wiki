@@ -2,8 +2,7 @@
 
 
 ### Command EpicRename
-No permissions.    
-*Permissions will be added in a future update. (Probably when issue #31 is completed.)*
+/epicrename reload: `epicrename.reload`
 
 
 ### Command Rename
