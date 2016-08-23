@@ -2,8 +2,8 @@
 
 
 ### Command EpicRename
-/epicrename reload: `epicrename.reload`
-
+/epicrename reload: `epicrename.reload`   
+/epicrename dev <args>: `epicrename.devcommands` (In development in latest version.)
 
 ### Command Rename
 Basic permission: `epicrename.rename`      
@@ -20,7 +20,10 @@ Basic permission: `epicrename.renameentity`
 Bypass permission: `epicrename.bypass.charlimit`    
 
 ### Material Blacklist Bypass Permission
-Bypass permission: `epicrename.bypass.materialblacklist`
+Bypass permission: `epicrename.bypass.materialblacklist`   
+
+
+
 
  
 
