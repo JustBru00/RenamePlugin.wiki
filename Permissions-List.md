@@ -2,7 +2,7 @@
 
 
 ### Command EpicRename
-/epicrename reload: epicrename.reload (Changing in version 3.0-DEV to `epicrename.epicrename.reload`)      
+/epicrename reload: `epicrename.reload` (Changing in version 3.0-DEV to `epicrename.epicrename.reload`)      
 Basic permission: `epicrename.epicrename` (Added in version 3.0-DEV)   
 /epicrename debug: `epicrename.epicrename.debug` (Added in version 3.0-DEV)    
 
