@@ -2,8 +2,9 @@
 
 
 ### Command EpicRename
-/epicrename reload: `epicrename.reload`   
+/epicrename reload: `epicrename.reload` (Changing in version 3.0-DEV to `epicrename.epicrename.reload`)    
 Basic permission: `epicrename.epicrename` (Added in version 3.0-DEV)   
+/epicrename debug: `epicrename.epicrename.debug` (Added in version 3.0-DEV)    
 
 ### Command Rename
 Basic permission: `epicrename.rename`      
@@ -26,7 +27,7 @@ Bypass permission: `epicrename.bypass.materialblacklist`
 /renameentity: `epicrename.bypass.costs.renameentity` (Added in version 3.0-DEV)    
 /rename: `epicrename.bypass.costs.rename` (Added in version 3.0-DEV)   
 /lore: `epicrename.bypass.costs.lore` (Added in version 3.0-DEV)   
-All Commands: `epicrename.bypass.costs.*` (Added in version 3.0-DEV)     
+All Commands: `epicrename.bypass.costs.*` (Added in version 3.0-DEV)        
  
 
 
