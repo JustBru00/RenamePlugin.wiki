@@ -18,8 +18,9 @@ Basic Permission: `epicrename.lore`
 ### Character limit permissions
 Bypass permission: `epicrename.bypass.charlimit`    
 
-### Material Blacklist Bypass Permission
-Bypass permission: `epicrename.bypass.materialblacklist`  
+### Blacklists Bypass Permissions
+Material blacklist bypass permission: `epicrename.bypass.materialblacklist`  
+Text blacklist bypass permission: `epicrename.bypass.textblacklist`     
 
 ### Command Cost Bypass Permissions (Added in version 3.0-DEV)   
 /renameentity: `epicrename.bypass.costs.renameentity` (Added in version 3.0-DEV)    
