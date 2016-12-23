@@ -13,7 +13,9 @@ Per material permission: `epicrename.rename.MATERIAL_HERE`
 Permission for all materials: `epicrename.rename.*`    
 
 ### Command Lore
-Basic Permission: `epicrename.lore`    
+Basic Permission: `epicrename.lore` 
+Per material permission: `epicrename.lore.MATERIAL_HERE`    
+Permission for all materials: `epicrename.lore.*`    
 
 ### Character limit permissions
 Bypass permission: `epicrename.bypass.charlimit`    
