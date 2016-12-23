@@ -23,7 +23,6 @@ Material blacklist bypass permission: `epicrename.bypass.materialblacklist`
 Text blacklist bypass permission: `epicrename.bypass.textblacklist`     
 
 ### Command Cost Bypass Permissions (Added in version 3.0-DEV)   
-/renameentity: `epicrename.bypass.costs.renameentity` (Added in version 3.0-DEV)    
 /rename: `epicrename.bypass.costs.rename` (Added in version 3.0-DEV)   
 /lore: `epicrename.bypass.costs.lore` (Added in version 3.0-DEV)   
 All Commands: `epicrename.bypass.costs.*` (Added in version 3.0-DEV)        
