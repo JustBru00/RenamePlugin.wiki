@@ -8,14 +8,14 @@ Basic permission: `epicrename.epicrename`
 /epicrename debug: `epicrename.epicrename.debug`        
 
 ### Command Rename
-Basic permission: `epicrename.rename`      
-Per material permission: `epicrename.rename.MATERIAL_HERE`    
-Permission for all materials: `epicrename.rename.*`    
+Basic permission: `epicrename.rename`           
+Per material permission: `epicrename.rename.MATERIAL_HERE`        
+Permission for all materials: `epicrename.rename.*`            
 
 ### Command Lore
-Basic Permission: `epicrename.lore` 
-Per material permission: `epicrename.lore.MATERIAL_HERE`    
-Permission for all materials: `epicrename.lore.*`    
+Basic Permission: `epicrename.lore`   
+Per material permission: `epicrename.lore.MATERIAL_HERE`           
+Permission for all materials: `epicrename.lore.*`              
 
 ### Character limit permissions
 Bypass permission: `epicrename.bypass.charlimit`    
