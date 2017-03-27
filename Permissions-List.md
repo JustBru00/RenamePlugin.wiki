@@ -17,6 +17,12 @@ Basic Permission: `epicrename.lore`
 Per material permission: `epicrename.lore.MATERIAL_HERE`           
 Permission for all materials: `epicrename.lore.*`              
 
+### Command SetLoreLine
+Basic permission: `epicrename.setloreline`         
+
+### Command RemoveLore
+Basic permission: `epicrename.removeloreline`       
+
 ### Character limit permissions
 Bypass permission: `epicrename.bypass.charlimit`    
 
