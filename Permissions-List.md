@@ -1,5 +1,5 @@
 # List of permissions
-###These are for version 3.0+
+These are for version 3.0+
 
 
 ### Command EpicRename
@@ -22,6 +22,12 @@ Basic permission: `epicrename.setloreline`
 
 ### Command RemoveLore
 Basic permission: `epicrename.removeloreline`       
+
+### Command Glow
+Basic permission `epicrename.glow`     
+
+### Command Removeglow
+Basic permission: `epicrename.removeglow`     
 
 ### Character limit permissions
 Bypass permission: `epicrename.bypass.charlimit`    
