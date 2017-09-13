@@ -24,7 +24,7 @@ Basic permission: `epicrename.setloreline`
 Basic permission: `epicrename.removeloreline`       
 
 ### Command Glow
-Basic permission `epicrename.glow`     
+Basic permission: `epicrename.glow`     
 
 ### Command Removeglow
 Basic permission: `epicrename.removeglow`     
