@@ -22,8 +22,8 @@ blacklists:
 ```
 
 ### Material Blacklist
-The material blacklist currently applies to the following commands: /rename, /lore, /setloreline, /removeloreline, /glow, /removeglow.
-The material blacklist checks against the list found at `blacklists.material` in the config. If the material of the proposed item matches one listed in the config it blocked. Unless the player has the bypass permission. (`epicrename.bypass.materialblacklist`)
+The material blacklist currently applies to the following commands: /rename, /lore, /setloreline, /removeloreline, /glow, and /removeglow.
+The material blacklist checks against the list found at `blacklists.material` in the config. If the material of the proposed item matches one listed in the config it blocked. Only exact bukkit materials are accepted. You can find the full list [here.](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) Unless the player has the bypass permission. (`epicrename.bypass.materialblacklist`)
 ```
 blacklists:
   material:
