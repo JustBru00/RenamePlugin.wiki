@@ -4,7 +4,7 @@ Last updated for version 3.1.4.
 ### Changes coming in version 3.2:
 Formatting permissions: `epicrename.{CMD}.format.{CODE}`   
 Per material permissions will change: `epicrename.{CMD}.material.{MATERIAL}`   
-The old permissions will be depreciated as it will be removed in a future version. (So the old permissions will still work but, they will be removed in the next minor update.)        
+The old permissions will be depreciated as they will be removed in a future version. (So the old permissions will still work but, they will be removed in the next minor update.)        
 
 
 ### Command EpicRename
