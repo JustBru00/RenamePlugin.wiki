@@ -23,7 +23,7 @@ Per material permission: `epicrename.lore.material.MATERIAL_HERE`
 Permission for all materials: `epicrename.lore.material.*`              
 
 ### Command SetLoreLine
-Basic permission: `epicrename.setloreline` 
+Basic permission: `epicrename.setloreline`    
 Per material permission: `epicrename.setloreline.material.MATERIAL_HERE`   
 Permissions for all materials: `epicrename.setloreline.material.*`           
 
