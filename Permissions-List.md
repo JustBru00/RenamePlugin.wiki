@@ -1,5 +1,5 @@
 # List of permissions
-Last updated for version 3.1.4.
+Last updated for version 3.2.
 
 ### Changes coming in version 3.2:
 Formatting permissions: `epicrename.{CMD}.format.{CODE}`   
@@ -14,25 +14,33 @@ Basic permission: `epicrename.epicrename`
 
 ### Command Rename
 Basic permission: `epicrename.rename`           
-Per material permission: `epicrename.rename.MATERIAL_HERE`        
-Permission for all materials: `epicrename.rename.*`            
+Per material permission: `epicrename.rename.material.MATERIAL_HERE`        
+Permission for all materials: `epicrename.rename.material.*`            
 
 ### Command Lore
 Basic Permission: `epicrename.lore`   
-Per material permission: `epicrename.lore.MATERIAL_HERE`           
-Permission for all materials: `epicrename.lore.*`              
+Per material permission: `epicrename.lore.material.MATERIAL_HERE`           
+Permission for all materials: `epicrename.lore.material.*`              
 
 ### Command SetLoreLine
-Basic permission: `epicrename.setloreline`         
+Basic permission: `epicrename.setloreline` 
+Per material permission: `epicrename.setloreline.material.MATERIAL_HERE`   
+Permissions for all materials: `epicrename.setloreline.material.*`           
 
 ### Command RemoveLore
 Basic permission: `epicrename.removeloreline`       
+Per material permission: `epicrename.removeloreline.material.MATERIAL_HERE`   
+Permissions for all materials: `epicrename.removeloreline.material.*`           
 
 ### Command Glow
 Basic permission: `epicrename.glow`     
+Per material permission: `epicrename.glow.material.MATERIAL_HERE`   
+Permissions for all materials: `epicrename.glow.material.*`           
 
 ### Command Removeglow
 Basic permission: `epicrename.removeglow`     
+Per material permission: `epicrename.removeglow.material.MATERIAL_HERE`   
+Permissions for all materials: `epicrename.removeglow.material.*`           
 
 ### Character limit permissions
 Bypass permission: `epicrename.bypass.charlimit`    
