@@ -33,8 +33,8 @@ Permissions for all formatting codes: `epicrename.lore.format.*`
 Basic permission: `epicrename.setloreline`    
 Per material permission: `epicrename.setloreline.material.MATERIAL_HERE`   
 Permissions for all materials: `epicrename.setloreline.material.*`        
-Formatting code permissions: `epicrename.rename.format.CODE`        
-Permissions for all formatting codes: `epicrename.rename.format.*`         
+Formatting code permissions: `epicrename.setloreline.format.CODE`        
+Permissions for all formatting codes: `epicrename.setloreline.format.*`         
 
 ### Command RemoveLore
 Basic permission: `epicrename.removeloreline`       
