@@ -45,7 +45,7 @@ Basic permission: `epicrename.removeglow`
 Per material permission: `epicrename.removeglow.material.MATERIAL_HERE`   
 Permissions for all materials: `epicrename.removeglow.material.*`           
 
-### Character limit permissions
+### Character Limit Bypass Permissions
 Bypass permission: `epicrename.bypass.charlimit`    
 
 ### Blacklists Bypass Permissions
