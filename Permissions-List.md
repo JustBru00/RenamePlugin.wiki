@@ -1,7 +1,7 @@
 # List of permissions
 Last updated for version 3.2.
 
-THIS LIST IS BEING UPDATED FOR THE UPCOMING VERSION 3.2. The old list can be found at:    
+THIS LIST IS UPDATED FOR THE VERSION 3.2 RELEASE. The list for older versions can be found at:    
 https://github.com/JustBru00/RenamePlugin/wiki/Permissions-List/c25d3031abbced17793bab878c38e7cd6af24b74
 
 ### Changes in version 3.2:
