@@ -7,7 +7,7 @@ https://github.com/JustBru00/RenamePlugin/wiki/Permissions-List/c25d3031abbced17
 ### Changes in version 3.2:
 Formatting permissions: `epicrename.{CMD}.format.{CODE}`   
 Per material permissions: `epicrename.{CMD}.material.{MATERIAL}`   
-The old permissions will be depreciated as they will be removed in a future version. (So the old permissions will still work but, they will be removed in the next minor update.)        
+The old per material permissions will be depreciated as they will be removed in a future version. (So the old per material permissions will still work but, they will be removed in the next minor update.)        
 
 
 ### Command EpicRename
