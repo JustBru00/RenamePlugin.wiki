@@ -18,17 +18,23 @@ Basic permission: `epicrename.epicrename`
 ### Command Rename
 Basic permission: `epicrename.rename`           
 Per material permission: `epicrename.rename.material.MATERIAL_HERE`        
-Permission for all materials: `epicrename.rename.material.*`            
+Permission for all materials: `epicrename.rename.material.*`           
+Formatting code permissions: `epicrename.rename.format.CODE`        
+Permissions for all formatting codes: `epicrename.rename.format.*`      
 
 ### Command Lore
 Basic Permission: `epicrename.lore`   
 Per material permission: `epicrename.lore.material.MATERIAL_HERE`           
 Permission for all materials: `epicrename.lore.material.*`              
+Formatting code permissions: `epicrename.lore.format.CODE`        
+Permissions for all formatting codes: `epicrename.lore.format.*`      
 
 ### Command SetLoreLine
 Basic permission: `epicrename.setloreline`    
 Per material permission: `epicrename.setloreline.material.MATERIAL_HERE`   
-Permissions for all materials: `epicrename.setloreline.material.*`           
+Permissions for all materials: `epicrename.setloreline.material.*`        
+Formatting code permissions: `epicrename.rename.format.CODE`        
+Permissions for all formatting codes: `epicrename.rename.format.*`         
 
 ### Command RemoveLore
 Basic permission: `epicrename.removeloreline`       
