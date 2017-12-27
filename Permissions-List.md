@@ -57,6 +57,8 @@ Bypass permission: `epicrename.bypass.charlimit`
 ### Blacklists Bypass Permissions
 Material blacklist bypass permission: `epicrename.bypass.materialblacklist`  
 Text blacklist bypass permission: `epicrename.bypass.textblacklist`     
+Existing name blacklist bypass permission: `epicrename.bypass.existingname`      
+Existing lore blacklist bypass permission: `epicrename.bypass.existinglore`    
 
 ### Command Cost Bypass Permissions    
 /rename: `epicrename.bypass.costs.rename`   
