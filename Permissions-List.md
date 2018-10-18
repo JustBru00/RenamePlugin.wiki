@@ -1,13 +1,8 @@
 # List of permissions
-Last updated for version 3.3.
+Last updated for version 3.5.
 
-THIS LIST IS UPDATED FOR THE VERSION 3.3 RELEASE. The list for versions older than 3.2 can be found at:    
-https://github.com/JustBru00/RenamePlugin/wiki/Permissions-List/c25d3031abbced17793bab878c38e7cd6af24b74
-
-### Changes in version 3.3:
-Added bypass permissions for new existing name and existing lore blacklist.     
-Existing name blacklist bypass permission: `epicrename.bypass.existingname`           
-Existing lore blacklist bypass permission: `epicrename.bypass.existinglore`     
+THIS LIST IS UPDATED FOR THE VERSION 3.5 RELEASE. The list for versions older than 3.2 can be found at:    
+https://github.com/JustBru00/RenamePlugin/wiki/Permissions-List/c25d3031abbced17793bab878c38e7cd6af24b74   
 
 ### Command EpicRename
 Basic permission: `epicrename.epicrename`      
