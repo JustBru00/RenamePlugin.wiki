@@ -64,7 +64,9 @@ Existing lore blacklist bypass permission: `epicrename.bypass.existinglore`
 /lore: `epicrename.bypass.costs.lore`    
 All Commands: `epicrename.bypass.costs.*`       
  
-
+### Formatting Code Limit Bypass Permissions    
+Maximum Limit Bypass: `epicrename.bypass.formattingcodemax`      
+Minimum Limit Bypass: `epicrename.bypass.formattingcodemin`     
 
 
 
