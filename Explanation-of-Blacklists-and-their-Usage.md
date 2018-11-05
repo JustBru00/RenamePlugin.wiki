@@ -36,7 +36,7 @@ blacklists:
     - 'i am from planet minecraft'
 ```     
 
-###Existing Name Blacklist
+### Existing Name Blacklist
 The existing name blacklist is located at `blacklists.existingname`. It currently applies to /rename, /lore, /setloreline, /removeloreline, /glow, and /removeglow. This blacklist checks if the item the player is attempting to edit is already named with one of the names listed in the config. The names are checked without formatting codes and is case insensitive.
 Config Example:
 ```
@@ -46,7 +46,7 @@ Config Example:
     - 'Voting Token'
 ```   
 
-###Existing Lore Line Blacklist
+### Existing Lore Line Blacklist
 The existing lore line blacklist is located at `blacklists.existingloreline`. It currently applies to /rename, /lore, /setloreline, /removeloreline, /glow, and /removeglow. This blacklist checks if the item the player is attempting to edit already has some text on one of the lines of lore. The text from the config is checked against every line separately without formatting codes and is case insensitive. 
 Config Example:
 ```
