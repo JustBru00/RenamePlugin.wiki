@@ -1,7 +1,7 @@
 # List of permissions
-Last updated for version 3.5.
+Last updated for version 3.6-INDEV
 
-THIS LIST IS UPDATED FOR THE VERSION 3.5 RELEASE. The list for versions older than 3.2 can be found at:    
+THIS LIST IS UPDATED FOR THE VERSION 3.6-INDEV RELEASE. The list for versions older than 3.2 can be found at:    
 https://github.com/JustBru00/RenamePlugin/wiki/Permissions-List/c25d3031abbced17793bab878c38e7cd6af24b74   
 
 ### Command EpicRename
@@ -57,6 +57,7 @@ Existing lore blacklist bypass permission: `epicrename.bypass.existinglore`
 ### Command Cost Bypass Permissions    
 /rename: `epicrename.bypass.costs.rename`   
 /lore: `epicrename.bypass.costs.lore`    
+/glow: `epicreaname.bypass.costs.glow`     
 All Commands: `epicrename.bypass.costs.*`       
  
 ### Formatting Code Limit Bypass Permissions    
