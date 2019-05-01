@@ -43,7 +43,13 @@ Permissions for all materials: `epicrename.glow.material.*`
 ### Command Removeglow
 Basic permission: `epicrename.removeglow`     
 Per material permission: `epicrename.removeglow.material.MATERIAL_HERE`   
-Permissions for all materials: `epicrename.removeglow.material.*`           
+Permissions for all materials: `epicrename.removeglow.material.*`        
+
+### Command Import
+Basic permission: `epicrename.import`     
+
+### Command Export   
+Basic permission: `epicrename.export`      
 
 ### Character Limit Bypass Permissions
 Bypass permission: `epicrename.bypass.charlimit`    
