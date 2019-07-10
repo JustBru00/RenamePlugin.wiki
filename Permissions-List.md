@@ -1,7 +1,7 @@
 # List of permissions
-Last updated for version 3.6-RC1
+Last updated for version 3.6
 
-THIS LIST IS UPDATED FOR THE VERSION 3.6-RC1 RELEASE. The list for versions older than 3.2 can be found at:    
+THIS LIST IS UPDATED FOR THE VERSION 3.6 RELEASE. The list for versions older than 3.2 can be found at:    
 https://github.com/JustBru00/RenamePlugin/wiki/Permissions-List/c25d3031abbced17793bab878c38e7cd6af24b74   
 
 ### Command EpicRename
