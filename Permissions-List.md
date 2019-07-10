@@ -30,7 +30,7 @@ Permissions for all materials: `epicrename.setloreline.material.*`
 Formatting code permissions: `epicrename.setloreline.format.CODE`        
 Permissions for all formatting codes: `epicrename.setloreline.format.*`         
 
-### Command RemoveLore
+### Command RemoveLoreLine
 Basic permission: `epicrename.removeloreline`       
 Per material permission: `epicrename.removeloreline.material.MATERIAL_HERE`   
 Permissions for all materials: `epicrename.removeloreline.material.*`           
