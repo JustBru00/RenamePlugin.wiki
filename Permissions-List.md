@@ -33,7 +33,14 @@ Permissions for all formatting codes: `epicrename.setloreline.format.*`
 ### Command RemoveLoreLine
 Basic permission: `epicrename.removeloreline`       
 Per material permission: `epicrename.removeloreline.material.MATERIAL_HERE`   
-Permissions for all materials: `epicrename.removeloreline.material.*`           
+Permissions for all materials: `epicrename.removeloreline.material.*`    
+
+### Command InsertLoreLine
+Basic permission: `epicrename.insertloreline`    
+Per material permission: `epicrename.insertloreline.material.MATERIAL_HERE`   
+Permissions for all materials: `epicrename.insertloreline.material.*`        
+Formatting code permissions: `epicrename.insertloreline.format.CODE`        
+Permissions for all formatting codes: `epicrename.insertloreline.format.*`                
 
 ### Command Glow
 Basic permission: `epicrename.glow`     
