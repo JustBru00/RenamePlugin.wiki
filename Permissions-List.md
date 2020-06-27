@@ -33,8 +33,10 @@ Last updated for version 3.8.
 - Provides all materials for /removeglow. Provides basic epicrename.removeglow permission as well.     
 
 `epicrename.bypass.*`
-- Provides all bypass permissions.
-
+- Provides all bypass permissions.    
+     
+      
+     
 ## Full Permissions List
 
 ### Command EpicRename
