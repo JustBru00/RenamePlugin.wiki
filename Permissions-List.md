@@ -1,7 +1,7 @@
 # List of permissions
 Last updated for version 3.8
 
-## Easy (wild card) permissions list
+## Easy (wild card or *) permissions list
 
 `epicrename.administrator`     
 + Permissions for all commands with all materials and all formatting codes.     
