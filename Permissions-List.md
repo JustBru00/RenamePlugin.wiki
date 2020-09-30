@@ -1,5 +1,5 @@
 # List of permissions
-Last updated for version 3.8.
+Last updated for version 3.9.
 
 ## Easy permissions list
 
