@@ -1,5 +1,5 @@
 # List of permissions
-Last updated for version 3.10.1.
+Last updated for version 3.11-RC1.
 
 ## Easy permissions list
 
@@ -34,8 +34,17 @@ Last updated for version 3.10.1.
 
 `epicrename.bypass.*`
 - Provides all bypass permissions.    
+
+`epicrename.removename.*`
+- Provides all materials for /removename. Provides basic epicrename.removename permission as well.
+
+`epicrename.removelore.*`
+- Provides all materials for /removelore. Provides basic epicrename.renamelore permission as well.
+
+`epicrename.hideenchantments.*`
+- Provides all materials for /hideenchantments. Provides basic epicrename.hideenchantments permission as well.
      
-## Full Permissions List (new)
+## Full Permissions List
 ```
 permissions:
   epicrename.epicrename:
@@ -275,6 +284,20 @@ permissions:
         
   epicrename.export:
     description: Allows access to the /export command. This command allows the player to export their items to be used on another server with EpicRename installed with just a link.
+
+  epicrename.removename:
+    description: Basic permission for the /removename command.  
+  epicrename.removename.material.MATERIAL_HERE:
+    description: Placeholder permission. Use an actual bukkit material for this permission to work. Ex. epicrename.removename.material.STONE
+  epicrename.removename.material.*:
+    description: Allows all materials for the /removename command.  
+    
+  epicrename.removelore:
+    description: Basic permission for the /removelore command.  
+  epicrename.removelore.material.MATERIAL_HERE:
+    description: Placeholder permission. Use an actual bukkit material for this permission to work. Ex. epicrename.removelore.material.STONE
+  epicrename.removelore.material.*:
+    description: Allows all materials for the /removelore command.      
       
   epicrename.bypass.charlimit:
     description: Allows the user to bypass the character limit set for /rename.
@@ -300,6 +323,13 @@ permissions:
     description: Allows the user to bypass the formatting code maximum setting.
   epicrename.bypass.formattingcodemin:
     description: Allows the user to bypass the formatting code minimum setting.        
+  
+  epicrename.hideenchantments:
+    description: Allows the user to use the /hideenchantments command.
+  epicrename.hideenchantments.material.MATERIAL_HERE:
+    description: Placeholder permission. Use an actual bukkit material for this permission to work. Ex. epicrename.hideenchantments.material.STONE
+  epicrename.hideenchantments.material.*:
+    description: Allows all materials for the /hideenchantments command.  
   
   epicrename.rename.format.*:
     description: Allows all formatting codes for the /rename command.
@@ -420,6 +450,9 @@ permissions:
       epicrename.removeglow.*: true
       epicrename.import: true
       epicrename.export: true
+      epicrename.removename.*: true
+      epicrename.removelore.*: true
+      epicrename.hideenchantments.*: true
       
   epicrename.poweruser:
     description: Provides the user permission for all materials and all formatting codes for all commands except for /import, /epicrename reload, or /epicrename debug. Does not provide bypass permissions. Use epicrename.bypass.* for that.
@@ -433,6 +466,9 @@ permissions:
       epicrename.glow.*: true
       epicrename.removeglow.*: true
       epicrename.export: true
+      epicrename.removename.*: true
+      epicrename.removelore.*: true
+      epicrename.hideenchantments.*: true
       
   epicrename.rename.*:
     description: Provides the user permission for all materials and all formatting codes for /rename. Also provides basic permission epicrename.rename.        
@@ -461,12 +497,30 @@ permissions:
       epicrename.removeloreline: true
       epicrename.removeloreline.material.*: true
       
+  epicrename.removename.*:
+    description: Provides the user permission for all materials for /removename. Also provides basic permission epicrename.removename.
+    children:
+      epicrename.removename: true
+      epicrename.removename.material.*: true     
+      
+  epicrename.removelore.*:
+    description: Provides the user permission for all materials for /removelore. Also provides basic permission epicrename.removelore.
+    children:
+      epicrename.removelore: true
+      epicrename.removelore.material.*: true         
+      
   epicrename.insertloreline.*:
     description: Provides the user permission for all materials and all formatting codes for /insertloreline. Also provides basic permission epicrename.insertloreline.
     children:
       epicrename.insertloreline: true
       epicrename.insertloreline.material.*: true
       epicrename.insertloreline.format.*: true
+      
+  epicrename.hideenchantments.*:
+    description: Provides the user permission for all materials for /hideenchantments. Also provides basic permission epicrename.hideenchantments.
+    children:
+      epicrename.hideenchantments: true
+      epicrename.hideenchantments.material.*: true
             
   epicrename.glow.*:
     description: Provides the user permission for all materials for /glow. Also provides basic permission epicrename.glow.       
