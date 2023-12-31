@@ -1,5 +1,5 @@
 # List of permissions
-Last updated for version 3.11-RC1.
+Last updated for version 3.12.
 
 ## Easy permissions list
 
@@ -43,6 +43,18 @@ Last updated for version 3.11-RC1.
 
 `epicrename.hideenchantments.*`
 - Provides all materials for /hideenchantments. Provides basic epicrename.hideenchantments permission as well.
+
+`epicrename.unhideenchantments.*`
+- Provides all materials for /unhideenchantments. Provides basic epicrename.unhideenchantments permission as well.
+
+`epicrename.addloreline.*`
+- Provides all materials for /addloreline. Provides basic epicrename.addloreline permission as well.
+
+`epicrename.editname.*`
+- Provides all materials for /editname. Provides basic epicrename.editname permission as well.
+
+`epicrename.editlore.*`
+- Provides all materials for /editlore. Provides basic epicrename.editlore permission as well.
      
 ## Full Permissions List
 ```
